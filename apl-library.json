@@ -1,0 +1,20 @@
+{
+  "name": "scrapinghub_entrypoint_scrapy",
+  "package": "scrapinghub-entrypoint-scrapy",
+  "version": "1.0.0",
+  "title": "مكتبة scrapinghub_entrypoint_scrapy للغة APL",
+  "description": "مكتبة sh_scrapy للغة APL. كلمات عربية للغة APL تلف حزمة sh_scrapy.",
+  "entry": "scrapinghub_entrypoint_scrapy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scrapinghub-entrypoint-scrapy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scrapinghub_entrypoint_scrapy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scrapinghub_entrypoint_scrapy"
+}
